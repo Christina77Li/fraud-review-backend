@@ -7,7 +7,10 @@ authors = [
     { name = "Christina77Li", email = "lirj7christina@gmail.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "fastapi>=0.165.0",
+    "uvicorn[standard]>=0.55.0",
+]
 
 [project.scripts]
 fraud-review-backend = "fraud_review_backend:main"
