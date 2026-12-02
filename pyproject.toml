@@ -1,7 +1,7 @@
 [project]
 name = "fraud-review-backend"
 version = "0.1.0"
-description = "Add your description here"
+description = "Backend for card fraud review: real-time rule decisions, model scoring, a human review workflow with four-eyes approval, and a full audit trail."
 readme = "README.md"
 authors = [
     { name = "Christina77Li", email = "lirj7christina@gmail.com" }
